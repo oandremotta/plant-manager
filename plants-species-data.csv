@@ -1,0 +1,51 @@
+﻿id;scientificName;commonName;family;genus;soilType;origin;floweringPeriod;createdAt;description;
+1;Syagrus romanzoffiana;Palmeira Jerivá;Arecaceae;Syagrus;Rico em matéria orgânica;Brasil;Não se aplica;24/10/2025;Palmeira nativa da Mata Atlântica; muito usada no paisagismo.
+2;Passiflora edulis;Maracujá;Passifloraceae;Passiflora;Arenoso/Argiloso;Brasil;Primavera/Verão;24/10/2025;Trepadora frutífera cultivada por seu fruto.;
+3;Dracaena marginata;Dracena-de-Madagascar;Asparagaceae;Dracaena;Bem drenado;Madagascar;Raramente;24/10/2025;Planta arbustiva popular em ambientes internos por sua resistência.;
+4;Nephrolepis exaltata;Samambaia Americana;Nephrolepidaceae;Nephrolepis;Húmus/Argiloso;Américas Tropicais;Não se aplica;24/10/2025;Samambaia de folhas longas e pendentes.;
+5;Ocimum basilicum;Manjericão;Lamiaceae;Ocimum;Fértil e bem drenado;Ásia e África;Verão;24/10/2025;Erva aromática amplamente utilizada na culinária.;
+6;Zamioculcas zamiifolia;Zamioculca;Araceae;Zamioculcas;Substrato para suculentas;África Oriental;Raramente;24/10/2025;Planta muito robusta; tolera pouca luz.
+7;Rosa chinensis;Roseira;Rosaceae;Rosa;Rico e profundo;China;Primavera/Outono;24/10/2025;Arbusto famoso por suas flores ornamentais.;
+8;Eucalyptus globulus;Eucalipto;Myrtaceae;Eucalyptus;Pobre/Arenoso;Austrália;Inverno;24/10/2025;Árvore de crescimento rápido; conhecida pelo aroma.
+9;Saintpaulia ionantha;Violeta Africana;Gesneriaceae;Saintpaulia;Turfa;Tanzânia;Todo o ano;24/10/2025;Pequena planta de interior com flores aveludadas.;
+10;Monstera deliciosa;Costela-de-Adão;Araceae;Monstera;Rico e poroso;Américas Tropicais;Raramente;24/10/2025;Planta tropical com folhas grandes e recortadas.;
+11;Cocos nucifera;Coqueiro;Arecaceae;Cocos;Arenoso;Ásia/Oceania;Todo o ano;24/10/2025;Palmeira cultivada pelo seu fruto.;
+12;Lavandula angustifolia;Lavanda;Lamiaceae;Lavandula;Calcário/Alcalino;Mediterrâneo;Verão;24/10/2025;Arbusto aromático usado em perfumaria e fitoterapia.;
+13;Ficus benghalensis;Figueira-de-Bengala;Moraceae;Ficus;Rico e bem drenado;Índia;Raramente;24/10/2025;Árvore grande e imponente; conhecida por suas raízes aéreas.
+14;Aloe vera;Babosa;Asphodelaceae;Aloe;Arenoso/Drenado;Península Arábica;Primavera;24/10/2025;Suculenta com propriedades medicinais.;
+15;Chlorophytum comosum;Clorofito/Paulistinha;Asparagaceae;Chlorophytum;Universal;África do Sul;Raramente;24/10/2025;Planta pendente fácil de cultivar em interiores.;
+16;Hibiscus rosa-sinensis;Hibisco;Malvaceae;Hibiscus;Fértil e úmido;Ásia Oriental;Todo o ano;24/10/2025;Arbusto com flores grandes e coloridas.;
+17;Dendrobium nobile;Orquídea Dendrobium;Orchidaceae;Dendrobium;Substrato para orquídeas;Himalaia;Primavera;24/10/2025;Espécie de orquídea epífita.;
+18;Solanum lycopersicum;Tomateiro;Solanaceae;Solanum;Rico em matéria orgânica;Andes;Verão;24/10/2025;Hortaliça cultivada por seus frutos.;
+19;Asparagus densiflorus;Aspargo-alfinete;Asparagaceae;Asparagus;Universal;África do Sul;Raramente;24/10/2025;Planta ornamental com folhagem delicada.;
+20;Pachira aquatica;Muda da Fortuna;Malvaceae;Pachira;Úmido/Argiloso;América Central/Sul;Verão;24/10/2025;Árvore de interior com tronco trançado.;
+21;Agave americana;Agave;Asparagaceae;Agave;Pedregoso/Arenoso;México;Raramente;24/10/2025;Suculenta de grande porte e folhas espinhosas.;
+22;Olea europaea;Oliveira;Oleaceae;Olea;Calcário/Pedregoso;Mediterrâneo;Primavera;24/10/2025;Árvore produtora de azeitonas e azeite.;
+23;Epipremnum aureum;Jiboia;Araceae;Epipremnum;Universal;Sudeste Asiático;Raramente;24/10/2025;Trepadora popular por purificar o ar.;
+24;Spathiphyllum wallisii;Lírio da Paz;Araceae;Spathiphyllum;Rico e úmido;Américas Tropicais;Todo o ano;24/10/2025;Planta de interior com flores brancas e elegantes.;
+25;Coffea arabica;Cafezeiro;Rubiaceae;Coffea;Ácido e rico em húmus;Etiópia;Primavera;24/10/2025;Arbusto cultivado para a produção de café.;
+26;Hedera helix;Hera;Araliaceae;Hedera;Tolera diversos solos;Europa;Outono;24/10/2025;Trepadora perene usada para cobrir muros.;
+27;Sansevieria trifasciata;Espada de São Jorge;Asparagaceae;Sansevieria;Arenoso e drenado;África Ocidental;Raramente;24/10/2025;Planta resistente; tolera pouca luz e é ideal para iniciantes.
+28;Petunia x hybrida;Petúnia;Solanaceae;Petunia;Fértil e bem drenado;América do Sul;Primavera/Verão;24/10/2025;Planta anual com flores vibrantes e coloridas.;
+29;Cycas revoluta;Cica;Cycadaceae;Cycas;Arenoso/Pedregoso;Japão;Não se aplica;24/10/2025;Palmeira rústica e de crescimento lento.;
+30;Capsicum annuum;Pimenteira;Solanaceae;Capsicum;Rico e bem drenado;Américas;Verão;24/10/2025;Planta cultivada por seus frutos picantes.;
+31;Pilea peperomioides;Planta-da-Amizade;Urticaceae;Pilea;Bem drenado;China;Raramente;24/10/2025;Planta de interior com folhas redondas; fácil propagação.
+32;Bambusa vulgaris;Bambu Comum;Poaceae;Bambusa;Úmido e fértil;Ásia;Raramente;24/10/2025;Gramínea lenhosa; conhecida pelo seu crescimento rápido.
+33;Rosmarinus officinalis;Alecrim;Lamiaceae;Rosmarinus;Seco e calcário;Mediterrâneo;Primavera;24/10/2025;Erva aromática perene muito usada em temperos.;
+34;Beaucarnea recurvata;Pata de Elefante;Asparagaceae;Beaucarnea;Arenoso/Drenado;México;Raramente;24/10/2025;Planta suculenta com base do tronco inchada.;
+35;Vitis vinifera;Videira;Vitaceae;Vitis;Calcário/Pedregoso;Europa/Ásia;Primavera;24/10/2025;Trepadora cultivada para a produção de uvas e vinho.;
+36;Anthurium andraeanum;Antúrio;Araceae;Anthurium;Rico em matéria orgânica;Colômbia/Equador;Todo o ano;24/10/2025;Planta tropical com flores brilhantes em forma de coração.;
+37;Ficus lyrata;Figueira Lira;Moraceae;Ficus;Rico e poroso;África Ocidental;Raramente;24/10/2025;Árvore de interior com folhas grandes e em formato de lira.;
+38;Cymbidium spp.;Orquídea Cymbidium;Orchidaceae;Cymbidium;Substrato para orquídeas;Ásia;Inverno/Primavera;24/10/2025;Orquídea terrestre ou epífita com flores duradouras.;
+39;Mentha spicata;Hortelã;Lamiaceae;Mentha;Úmido e rico;Europa/Ásia;Verão;24/10/2025;Erva aromática conhecida por suas propriedades refrescantes.;
+40;Citrus limon;Limoeiro;Rutaceae;Citrus;Fértil e bem drenado;Ásia;Todo o ano;24/10/2025;Árvore frutífera cultivada pelo seu fruto ácido.;
+41;Yucca elephantipes;Yucca;Asparagaceae;Yucca;Arenoso/Seco;América Central;Verão;24/10/2025;Arbusto robusto; tolera seca e sol pleno.
+42;Hosta plantaginea;Hosta;Asparagaceae;Hosta;Úmido e sombreado;China;Verão;24/10/2025;Planta ornamental de folhagem abundante; ideal para sombra.
+43;Chamaedorea elegans;Palmeira Chamaedorea;Arecaceae;Chamaedorea;Úmido e rico;México/Guatemala;Raramente;24/10/2025;Pequena palmeira popular para ambientes internos.;
+44;Vriesea splendens;Bromélia Vriesea;Bromeliaceae;Vriesea;Substrato de orquídeas;Venezuela;Raramente;24/10/2025;Bromélia ornamental com folhas zebradas e inflorescência vermelha.;
+45;Cactus (diversas spp.);Cacto;Cactaceae;Diversos;Arenoso/Pedregoso;Américas;Verão/Raramente;24/10/2025;Planta suculenta adaptada a climas áridos.;
+46;Pothos (Epipremnum aureum);Jiboia;Araceae;Epipremnum;Universal;Sudeste Asiático;Raramente;24/10/2025;Trepadora popular por purificar o ar.;
+47;Philodendron bipinnatifidum;Filodendro;Araceae;Philodendron;Rico em matéria orgânica;Brasil;Raramente;24/10/2025;Planta ornamental com grandes folhas recortadas.;
+48;Calathea orbifolia;Calathea;Marantaceae;Calathea;Úmido e rico;Bolívia;Raramente;24/10/2025;Planta de interior com folhas grandes e padrões marcantes.;
+49;Dillenia indica;Árvore do Elefante;Dilleniaceae;Dillenia;Úmido/Argiloso;Índia;Primavera;24/10/2025;Árvore com flores grandes e frutos comestíveis.;
+50;Crassula ovata;Planta-Jade;Crassulaceae;Crassula;Arenoso/Drenado;África do Sul;Inverno;24/10/2025;Suculenta de fácil cuidado; associada à boa sorte e prosperidade.

@@ -1,21 +1,59 @@
 package br.edu.infnet.andremottaapi.domain;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.PastOrPresent;
+import jakarta.validation.constraints.Size;
+
 import java.time.LocalDate;
 
-public class PlantSpecies {
+@Entity
+public class PlantSpecie {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.AUTO)
     private Long id;
+
+    @NotBlank(message = "O nome científico não pode estar em branco.")
+    @Size(max = 100, message = "O nome científico deve ter no máximo 100 caracteres.")
     private String scientificName;
+
+    @NotBlank(message = "O nome comum é obrigatório.")
+    @Size(max = 100, message = "O nome comum deve ter no máximo 100 caracteres.")
     private String commonName;
+
+    @Size(max = 80, message = "A família deve ter no máximo 80 caracteres.")
     private String family;
+
+    @Size(max = 80, message = "O gênero deve ter no máximo 80 caracteres.")
     private String genus;
 
+    @Size(max = 80, message = "O tipo de solo deve ter no máximo 80 caracteres.")
+    private String soilType;
 
-    public PlantSpecies() {
+    @Size(max = 80, message = "A origem deve ter no máximo 80 caracteres.")
+    private String origin;
+
+    @Size(max = 80, message = "O período de floração deve ter no máximo 80 caracteres.")
+    private String floweringPeriod;
+
+    @NotNull(message = "A data de criação não pode ser nula.")
+    @PastOrPresent(message = "A data de criação deve ser atual ou anterior à data de hoje.")
+    private LocalDate createdAt = LocalDate.now();
+
+    @Size(max = 255, message = "A descrição deve ter no máximo 255 caracteres.")
+    private String description;
+
+    public PlantSpecie() {
     }
 
-    public PlantSpecies(Long id, String scientificName, String commonName, String family, String genus,
-                        String soilType, String origin, String floweringPeriod,
-                        LocalDate createdAt, String description) {
+    public PlantSpecie(Long id, String scientificName, String commonName, String family, String genus,
+                       String soilType, String origin, String floweringPeriod,
+                       LocalDate createdAt, String description) {
         this.id = id;
         this.scientificName = scientificName;
         this.commonName = commonName;
@@ -26,15 +64,6 @@ public class PlantSpecies {
         this.floweringPeriod = floweringPeriod;
         this.createdAt = createdAt;
         this.description = description;
-    }
-
-
-    public String getSoilType() {
-        return soilType;
-    }
-
-    public void setSoilType(String soilType) {
-        this.soilType = soilType;
     }
 
     public Long getId() {
@@ -77,6 +106,14 @@ public class PlantSpecies {
         this.genus = genus;
     }
 
+    public String getSoilType() {
+        return soilType;
+    }
+
+    public void setSoilType(String soilType) {
+        this.soilType = soilType;
+    }
+
     public String getOrigin() {
         return origin;
     }
@@ -108,15 +145,6 @@ public class PlantSpecies {
     public void setDescription(String description) {
         this.description = description;
     }
-
-    //    private SunlightRequirement sunlightRequirement;
-//    private WaterRequirement waterRequirement;
-    private String soilType;
-    private String origin;
-    private String floweringPeriod;
-    private LocalDate createdAt = LocalDate.now();
-    private String description;
-
 
     @Override
     public String toString() {

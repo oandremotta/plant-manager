@@ -1,6 +1,6 @@
 package br.edu.infnet.andremottaapi;
 
-import br.edu.infnet.andremottaapi.domain.PlantSpecies;
+import br.edu.infnet.andremottaapi.domain.PlantSpecie;
 import br.edu.infnet.andremottaapi.domain.service.PlantSpeciesService;
 import org.springframework.boot.ApplicationArguments;
 import org.springframework.boot.ApplicationRunner;
@@ -38,7 +38,7 @@ public class PlantSpeciesLoader implements ApplicationRunner {
                     continue;
                 }
 
-                PlantSpecies plantSpecies = new PlantSpecies(
+                PlantSpecie plantSpecies = new PlantSpecie(
                         Long.parseLong(fields[0].trim()),      // id
                         fields[1].trim(),                      // scientificName
                         fields[2].trim(),                      // commonName
@@ -56,9 +56,7 @@ public class PlantSpeciesLoader implements ApplicationRunner {
                 line = reader.readLine();
             }
 
-            System.out.println(this.plantSpeciesService.findAll());
-
-            System.out.println("✅ PlantSpeciesLoader concluído!");
+            System.out.println("✅ PlantSpeciesLoader finished!");
         }
     }
 }

@@ -1,0 +1,21 @@
+id;name;email;institution;nationality;specialization;orcid;salary;jobTitle;hireDate;addrType;number;complement;state;countryAddr;zip
+1;Alice Ferreira;alice.ferreira@example.com;USP;Brasil;Bot‚nica Amazınia;0000-0001-2345-6789;12500;;15/03/2023;RESIDENCIAL;100;CJ 101;SP;Brasil;01001-000
+2;Bruno Lima;bruno.lima@example.com;UFRJ;Brasil;Micologia;0000-0002-9876-5432;9800,5;;10/08/2022;TRABALHO;10;;RJ;Brasil;20040-020
+3;Carla Mendes;carla.mendes@example.com;UFMG;Brasil;Taxonomia de Angiospermas;0000-0003-1111-2222;14250;;05/11/2021;RESIDENCIAL;1;;MG;Brasil;30130-010
+4;Diego Rocha;diego.rocha@example.com;UFBA;Brasil;Etnobott„nica;0000-0004-3333-4444;8700;;20/05/2020;TRABALHO;5;;BA;Brasil;40020-160
+5;Eduarda Araujo;eduarda.araujo@example.com;UnB;Brasil;Ecologia de Campo;0000-0005-5555-6666;11500;;12/02/2019;RESIDENCIAL;0;Bloco D;DF;Brasil;70040-010
+6;Felipe Souza;felipe.souza@example.com;UFPR;Brasil;Fisiologia Vegetal;0000-0006-7777-8888;10200,75;;30/09/2018;TRABALHO;1250;;PR;Brasil;80020-310
+7;Gabriela Torres;gabriela.torres@example.com;UFAM;Brasil;Florestas Tropicais;0000-0007-9999-0000;13100;;18/01/2024;RESIDENCIAL;777;;AM;Brasil;69005-040
+8;Henrique Barros;henrique.barros@example.com;UFC;Brasil;Biogeografia;0000-0008-1212-3434;9600;;22/07/2023;TRABALHO;1500;Sala 804;CE;Brasil;60165-121
+9;Isabela Rodrigues;isabela.rodrigues@example.com;UFPE;Brasil;Fitoecologia;0000-0009-5656-7878;11890;;03/03/2022;RESIDENCIAL;45;;PE;Brasil;50030-170
+10;Jo√£o Pedro Nunes;joaopedro.nunes@example.com;UFRGS;Brasil;Fitoecologia;0000-0010-9090-1010;15000;;14/06/2021;TRABALHO;1001;;RS;Brasil;90020-007
+11;Karina Silva;karina.silva@example.com;UFPA;Brasil;Fitoecologia;0000-0011-1122-3344;8750,35;;09/10/2020;RESIDENCIAL;500;;PA;Brasil;66035-170
+12;Lucas Almeida;lucas.almeida@example.com;UFSC;Brasil;Bioinform√°tica Vegetal;0000-0012-5566-7788;13200;;01/12/2019;TRABALHO;2123;;SC;Brasil;88015-530
+13;Mariana Couto;mariana.couto@example.com;UFRN;Brasil;Fitoecologia;0000-0013-9900-1122;10450;;02/04/2024;RESIDENCIAL;1234;Ap 402;RN;Brasil;59020-315
+14;Nelson Ribeiro;nelson.ribeiro@example.com;UFSM;Brasil;Fitoecologia;0000-0014-3344-5566;9700;;27/02/2023;TRABALHO;1000;PrÈdio 13;RS;Brasil;97105-900
+15;Olivia Martins;olivia.martins@example.com;UFES;Brasil;Fitoecologia;0000-0015-7788-9900;12000;;19/09/2022;RESIDENCIAL;1000;;ES;Brasil;29010-003
+16;Paulo Teixeira;paulo.teixeira@example.com;UFMT;Brasil;Anatomia Vegetal;0000-0016-2233-4455;8900;;25/01/2021;TRABALHO;1500;;MT;Brasil;78020-000
+17;Queila Duarte;queila.duarte@example.com;UFGO;Brasil;Agroecologia;0000-0017-6677-8899;11000;;11/07/2020;RESIDENCIAL;2999;;GO;Brasil;74030-070
+18;Rafael Pires;rafael.pires@example.com;UFMS;Brasil;Ecofisiologia;0000-0018-1010-1212;9300;;06/05/2019;TRABALHO;150;;MS;Brasil;79002-350
+19;Sabrina Lopes;sabrina.lopes@example.com;UFAL;Brasil;Fitoecologia;0000-0019-1313-1414;10100;;29/08/2018;RESIDENCIAL;2000;;AL;Brasil;57055-000
+20;Thiago Carvalho;thiago.carvalho@example.com;UFMA;Brasil;Fitoecologia;0000-0020-1515-1616;9700;;18/03/2017;TRABALHO;1800;;MA;Brasil;65071-380

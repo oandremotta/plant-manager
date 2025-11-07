@@ -1,5 +1,7 @@
 package br.edu.infnet.andremottaapi.domain;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
+import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.Digits;
 import jakarta.validation.constraints.PositiveOrZero;
@@ -25,7 +27,7 @@ public class Researcher extends Person {
     private String institution;
 
     @Size(max = 80)
-    private String country;
+    private String nationality;
 
     @PositiveOrZero
     @Digits(integer = 12, fraction = 2)
@@ -38,21 +40,23 @@ public class Researcher extends Person {
 
     private LocalDate hireDate = LocalDate.now();
 
-    @OneToMany(mappedBy = "researcher", cascade = CascadeType.ALL, orphanRemoval = true)
+    @JsonManagedReference
+    @OneToMany(mappedBy = "researcher", cascade = CascadeType.ALL, orphanRemoval = true, fetch = FetchType.LAZY)
     private Set<Address> addresses = new LinkedHashSet<>();
 
-    @OneToMany(mappedBy = "author")
+    @JsonIgnore
+    @OneToMany(mappedBy = "author", fetch = FetchType.LAZY)
     private Set<PlantSpecie> authoredSpecies = new LinkedHashSet<>();
 
     public Researcher() {}
 
     public Researcher(Long id, String name, String email, String password,
-                      String institution, String specialization, String country,
+                      String institution, String specialization, String nationality,
                       String orcid, BigDecimal salary, JobTitle jobTitle) {
         super(id, name, email, password);
         this.institution = institution;
         this.specialization = specialization;
-        this.country = country;
+        this.nationality = nationality;
         this.orcid = orcid;
         this.salary = salary;
         this.jobTitle = jobTitle;
@@ -64,8 +68,8 @@ public class Researcher extends Person {
     public void setSpecialization(String specialization) { this.specialization = specialization; }
     public String getInstitution() { return institution; }
     public void setInstitution(String institution) { this.institution = institution; }
-    public String getCountry() { return country; }
-    public void setCountry(String country) { this.country = country; }
+    public String getNationality() { return nationality; }
+    public void setNationality(String nationality) { this.nationality = nationality; }
     public BigDecimal getSalary() { return salary; }
     public void setSalary(BigDecimal salary) { this.salary = salary; }
     public JobTitle getJobTitle() { return jobTitle; }

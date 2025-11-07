@@ -4,7 +4,7 @@ import br.edu.infnet.andremottaapi.domain.PlantFamily;
 import br.edu.infnet.andremottaapi.domain.PlantGenus;
 import br.edu.infnet.andremottaapi.domain.PlantSpecie;
 import br.edu.infnet.andremottaapi.domain.service.PlantFamiliesService;
-import br.edu.infnet.andremottaapi.domain.service.PlantGeneraService;
+import br.edu.infnet.andremottaapi.domain.service.PlantGenusService;
 import br.edu.infnet.andremottaapi.domain.service.PlantSpeciesService;
 import org.springframework.boot.ApplicationArguments;
 import org.springframework.boot.ApplicationRunner;
@@ -14,21 +14,20 @@ import java.io.BufferedReader;
 import java.io.FileReader;
 import java.nio.charset.StandardCharsets;
 import java.time.LocalDate;
-import java.util.Optional;
 
 @Component
 public class PlantSpeciesLoader implements ApplicationRunner {
 
     private final PlantSpeciesService plantSpeciesService;
     private final PlantFamiliesService plantFamiliesService;
-    private final PlantGeneraService plantGeneraService;
+    private final PlantGenusService plantGenusService;
 
     public PlantSpeciesLoader(PlantSpeciesService plantSpeciesService,
                               PlantFamiliesService plantFamiliesService,
-                              PlantGeneraService plantGeneraService) {
+                              PlantGenusService plantGenusService) {
         this.plantSpeciesService = plantSpeciesService;
         this.plantFamiliesService = plantFamiliesService;
-        this.plantGeneraService = plantGeneraService;
+        this.plantGenusService = plantGenusService;
     }
 
     @Override
@@ -60,9 +59,9 @@ public class PlantSpeciesLoader implements ApplicationRunner {
                         ));
 
                 // busca ou cria gênero vinculado à família
-                PlantGenus genus = plantGeneraService
+                PlantGenus genus = plantGenusService
                         .findByName(genusName)
-                        .orElseGet(() -> plantGeneraService.create(
+                        .orElseGet(() -> plantGenusService.create(
                                 new PlantGenus(null, genusName, "Desconhecido", null, null, family)
                         ));
 

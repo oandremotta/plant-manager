@@ -1,0 +1,647 @@
+{
+	"info": {
+		"_postman_id": "223ddd27-b040-4bd9-af9a-5e52b330710c",
+		"name": "André Motta - Java",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "12243738",
+		"_collection_link": "https://blue-shadow-28764.postman.co/workspace/plant-species~023980c8-cbac-408a-ab32-7c16e29c1d10/collection/12243738-223ddd27-b040-4bd9-af9a-5e52b330710c?action=share&source=collection_link&creator=12243738"
+	},
+	"item": [
+		{
+			"name": "Research",
+			"item": [
+				{
+					"name": "List All",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/researchers",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"researchers"
+							]
+						},
+						"description": "Generated from cURL: curl -X GET \"http://localhost:8080/api/researchers\"\r\n"
+					},
+					"response": []
+				},
+				{
+					"name": "GetById",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/researchers/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"researchers",
+								"1"
+							]
+						},
+						"description": "Generated from cURL: curl -X GET \"http://localhost:8080/api/researchers/1\"\r\n"
+					},
+					"response": []
+				},
+				{
+					"name": "Update",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Alice F. Ferreira\",\r\n    \"email\": \"alice.ferreira@example.com\",\r\n    \"password\": \"123456\",\r\n    \"institution\": \"USP\",\r\n    \"country\": \"Brasil\",\r\n    \"specialization\": \"Taxonomia\",\r\n    \"orcid\": \"0000-0001-2345-6789\",\r\n    \"salary\": 13200.50,\r\n    \"jobTitle\": \"SENIOR_RESEARCHER\",\r\n    \"hireDate\": \"2023-03-15\"\r\n  }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/researchers/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"researchers",
+								"1"
+							]
+						},
+						"description": "Generated from cURL: curl -X PUT \"http://localhost:8080/api/researchers/1\" \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -d '{\r\n    \"name\": \"Alice F. Ferreira\",\r\n    \"email\": \"alice.ferreira@example.com\",\r\n    \"password\": \"123456\",\r\n    \"institution\": \"USP\",\r\n    \"country\": \"Brasil\",\r\n    \"specialization\": \"Taxonomia\",\r\n    \"orcid\": \"0000-0001-2345-6789\",\r\n    \"salary\": 13200.50,\r\n    \"jobTitle\": \"SENIOR_RESEARCHER\",\r\n    \"hireDate\": \"2023-03-15\"\r\n  }'\r\n"
+					},
+					"response": []
+				},
+				{
+					"name": "Create",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Alice Ferreira\",\r\n    \"email\": \"alice.ferreira@example.com\",\r\n    \"password\": \"123456\",\r\n    \"institution\": \"USP\",\r\n    \"country\": \"Brasil\",\r\n    \"specialization\": \"Botânica Amazônica\",\r\n    \"orcid\": \"0000-0001-2345-6789\",\r\n    \"salary\": 12500.00,\r\n    \"jobTitle\": \"RESEARCHER\",\r\n    \"hireDate\": \"2023-03-15\"\r\n  }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/researchers",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"researchers"
+							]
+						},
+						"description": "Generated from cURL: curl -X POST \"http://localhost:8080/api/researchers\" \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -d '{\r\n    \"name\": \"Alice Ferreira\",\r\n    \"email\": \"alice.ferreira@example.com\",\r\n    \"password\": \"123456\",\r\n    \"institution\": \"USP\",\r\n    \"country\": \"Brasil\",\r\n    \"specialization\": \"Botânica Amazônica\",\r\n    \"orcid\": \"0000-0001-2345-6789\",\r\n    \"salary\": 12500.00,\r\n    \"jobTitle\": \"RESEARCHER\",\r\n    \"hireDate\": \"2023-03-15\"\r\n  }'\r\n"
+					},
+					"response": []
+				},
+				{
+					"name": "Create with address",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"João da Silva\",\r\n    \"email\": \"joao.silva@example.com\",\r\n    \"password\": \"123456\",\r\n    \"institution\": \"Universidade de São Paulo\",\r\n    \"specialization\": \"Botânica\",\r\n    \"nationality\": \"Brasileiro\",\r\n    \"orcid\": \"0000-0002-1825-0097\",\r\n    \"salary\": 12345.67,\r\n    \"jobTitle\": \"PROFESSOR\",\r\n    \"hireDate\": \"2023-09-10\",\r\n    \"addresses\": [\r\n      {\r\n        \"type\": \"RESIDENCIAL\",\r\n        \"zipCode\": \"01001-000\",\r\n        \"number\": \"123\",\r\n        \"complement\": \"Apto 45\"\r\n      },\r\n      {\r\n        \"type\": \"COMERCIAL\",\r\n        \"zipCode\": \"01311-000\",\r\n        \"street\": \"Av. Paulista\",\r\n        \"number\": \"1000\",\r\n        \"district\": \"Bela Vista\",\r\n        \"city\": \"São Paulo\",\r\n        \"state\": \"SP\",\r\n        \"country\": \"Brasil\"\r\n      }\r\n    ]\r\n  }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/researchers",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"researchers"
+							]
+						},
+						"description": "Generated from cURL: curl -X POST http://localhost:8080/api/researchers \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -d '{\r\n    \"name\": \"João da Silva\",\r\n    \"email\": \"joao.silva@example.com\",\r\n    \"password\": \"123456\",\r\n    \"institution\": \"Universidade de São Paulo\",\r\n    \"specialization\": \"Botânica\",\r\n    \"nationality\": \"Brasileiro\",\r\n    \"orcid\": \"0000-0002-1825-0097\",\r\n    \"salary\": 12345.67,\r\n    \"jobTitle\": \"PROFESSOR\",\r\n    \"hireDate\": \"2023-09-10\",\r\n    \"addresses\": [\r\n      {\r\n        \"type\": \"RESIDENCIAL\",\r\n        \"zipCode\": \"01001-000\",\r\n        \"number\": \"123\",\r\n        \"complement\": \"Apto 45\"\r\n      },\r\n      {\r\n        \"type\": \"COMERCIAL\",\r\n        \"zipCode\": \"01311-000\",\r\n        \"street\": \"Av. Paulista\",\r\n        \"number\": \"1000\",\r\n        \"district\": \"Bela Vista\",\r\n        \"city\": \"São Paulo\",\r\n        \"state\": \"SP\",\r\n        \"country\": \"Brasil\"\r\n      }\r\n    ]\r\n  }'\r\n"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete User",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/researchers/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"researchers",
+								"1"
+							]
+						},
+						"description": "Generated from cURL: curl -X DELETE \"http://localhost:8080/api/researchers/1\"\r\n"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Plant Family",
+			"item": [
+				{
+					"name": "http://localhost:8080/api/plants-families",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:8080/api/plants-families",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"plants-families"
+							]
+						},
+						"description": "Generated from cURL: curl -X GET \"http://localhost:8080/api/plants-families\" \\\r\n     -H \"Accept: application/json\"\r\n"
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:8080/api/plants-families/1",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:8080/api/plants-families/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"plants-families",
+								"1"
+							]
+						},
+						"description": "Generated from cURL: curl -X GET \"http://localhost:8080/api/plants-families/1\" \\\r\n     -H \"Accept: application/json\"\r\n"
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:8080/api/plants-families",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n           \"name\": \"Asteraceae\",\r\n           \"description\": \"Família das margaridas\"\r\n         }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/plants-families",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"plants-families"
+							]
+						},
+						"description": "Generated from cURL: curl -X POST \"http://localhost:8080/api/plants-families\" \\\r\n     -H \"Content-Type: application/json\" \\\r\n     -d '{\r\n           \"name\": \"Asteraceae\",\r\n           \"description\": \"Família das margaridas\"\r\n         }'\r\n"
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:8080/api/plants-families/1",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n           \"name\": \"Asteraceae\",\r\n           \"description\": \"Família revisada de margaridas\"\r\n         }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/plants-families/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"plants-families",
+								"1"
+							]
+						},
+						"description": "Generated from cURL: curl -X PUT \"http://localhost:8080/api/plants-families/1\" \\\r\n     -H \"Content-Type: application/json\" \\\r\n     -d '{\r\n           \"name\": \"Asteraceae\",\r\n           \"description\": \"Família revisada de margaridas\"\r\n         }'\r\n"
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:8080/api/plants-families/1",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/plants-families/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"plants-families",
+								"1"
+							]
+						},
+						"description": "Generated from cURL: curl -X DELETE \"http://localhost:8080/api/plants-families/1\"\r\n"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Plant Genus",
+			"item": [
+				{
+					"name": "Create",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n        \"name\": \"Rosa\",\r\n        \"author\": \"L.\",\r\n        \"yearDescribed\": 1753,\r\n        \"description\": \"Genus of roses\",\r\n        \"family\": { \"id\": 1 }\r\n      }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/plants-genus",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"plants-genus"
+							]
+						},
+						"description": "Generated from cURL: curl -X POST http://localhost:8080/api/plants-genus \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -d '{\r\n        \"name\": \"Rosa\",\r\n        \"author\": \"L.\",\r\n        \"yearDescribed\": 1753,\r\n        \"description\": \"Genus of roses\",\r\n        \"family\": { \"id\": 1 }\r\n      }'\r\n"
+					},
+					"response": []
+				},
+				{
+					"name": "List All",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/plants-genus",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"plants-genus"
+							]
+						},
+						"description": "Generated from cURL: curl -X GET http://localhost:8080/api/plants-genus\r\n"
+					},
+					"response": []
+				},
+				{
+					"name": "Get By Id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/plants-genus/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"plants-genus",
+								"1"
+							]
+						},
+						"description": "Generated from cURL: curl -X GET http://localhost:8080/api/plants-genus/1\r\n"
+					},
+					"response": []
+				},
+				{
+					"name": "update",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n        \"name\": \"Rosa Updated\",\r\n        \"author\": \"L.\",\r\n        \"yearDescribed\": 1753,\r\n        \"description\": \"Updated description\",\r\n        \"familyId\": 1\r\n      }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/plants-genus/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"plants-genus",
+								"1"
+							]
+						},
+						"description": "Generated from cURL: curl -X PUT http://localhost:8080/api/plants-genus/1 \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -d '{\r\n        \"name\": \"Rosa Updated\",\r\n        \"author\": \"L.\",\r\n        \"yearDescribed\": 1753,\r\n        \"description\": \"Updated description\",\r\n        \"family\": { \"id\": 1 }\r\n      }'\r\n"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/plants-genus/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"plants-genus",
+								"1"
+							]
+						},
+						"description": "Generated from cURL: curl -X DELETE http://localhost:8080/api/plants-genus/1\r\n"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Plant Specie",
+			"item": [
+				{
+					"name": "Create",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"scientificName\": \"Ficus benjamina\",\r\n    \"commonName\": \"Figueira\",\r\n    \"familyId\": 1,\r\n    \"genusId\": 1,\r\n    \"soilType\": \"Argiloso\",\r\n    \"origin\": \"Ásia\",\r\n    \"floweringPeriod\": \"Primavera\",\r\n    \"createdAt\": \"2025-01-01\",\r\n    \"description\": \"Árvore ornamental comum em jardins.\",\r\n    \"authorId\": 1\r\n  }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/plants-species",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"plants-species"
+							]
+						},
+						"description": "Generated from cURL: curl -X POST \"http://localhost:8080/api/plants-species\" \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -d '{\r\n    \"scientificName\": \"Ficus benjamina\",\r\n    \"commonName\": \"Figueira\",\r\n    \"familyId\": 1,\r\n    \"genusId\": 1,\r\n    \"soilType\": \"Argiloso\",\r\n    \"origin\": \"Ásia\",\r\n    \"floweringPeriod\": \"Primavera\",\r\n    \"createdAt\": \"2025-01-01\",\r\n    \"description\": \"Árvore ornamental comum em jardins.\",\r\n    \"authorId\": 1\r\n  }'\r\n"
+					},
+					"response": []
+				},
+				{
+					"name": "List All",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/plants-species",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"plants-species"
+							]
+						},
+						"description": "Generated from cURL: curl -X GET \"http://localhost:8080/api/plants-species\"\r\n"
+					},
+					"response": []
+				},
+				{
+					"name": "Get By Scientfc name",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/plants-species?scientificName=ficus",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"plants-species"
+							],
+							"query": [
+								{
+									"key": "scientificName",
+									"value": "ficus"
+								}
+							]
+						},
+						"description": "Generated from cURL: curl -X GET \"http://localhost:8080/api/plants-species?scientificName=ficus\"\r\n"
+					},
+					"response": []
+				},
+				{
+					"name": "Get By Id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/plants-species/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"plants-species",
+								"1"
+							]
+						},
+						"description": "Generated from cURL: curl -X GET \"http://localhost:8080/api/plants-species/1\"\r\n"
+					},
+					"response": []
+				},
+				{
+					"name": "update",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"scientificName\": \"Ficus benjamina updated\",\r\n    \"commonName\": \"Figueira Atualizada\",\r\n    \"familyId\": 1,\r\n    \"genusId\": 1,\r\n    \"soilType\": \"Arenoso\",\r\n    \"origin\": \"Ásia\",\r\n    \"floweringPeriod\": \"Verão\",\r\n    \"createdAt\": \"2025-02-01\",\r\n    \"description\": \"Descrição atualizada.\",\r\n    \"authorId\": 1\r\n  }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/plants-species/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"plants-species",
+								"1"
+							]
+						},
+						"description": "Generated from cURL: curl -X PUT \"http://localhost:8080/api/plants-species/1\" \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -d '{\r\n    \"scientificName\": \"Ficus benjamina updated\",\r\n    \"commonName\": \"Figueira Atualizada\",\r\n    \"familyId\": 1,\r\n    \"genusId\": 1,\r\n    \"soilType\": \"Arenoso\",\r\n    \"origin\": \"Ásia\",\r\n    \"floweringPeriod\": \"Verão\",\r\n    \"createdAt\": \"2025-02-01\",\r\n    \"description\": \"Descrição atualizada.\",\r\n    \"authorId\": 1\r\n  }'\r\n"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/plants-species/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"plants-species",
+								"1"
+							]
+						},
+						"description": "Generated from cURL: curl -X DELETE \"http://localhost:8080/api/plants-species/1\"\r\n"
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

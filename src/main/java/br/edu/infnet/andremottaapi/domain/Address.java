@@ -1,67 +1,61 @@
 package br.edu.infnet.andremottaapi.domain;
 
+import com.fasterxml.jackson.annotation.JsonBackReference;
 import jakarta.persistence.*;
-import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 
 @Entity
 @Table(name = "address")
 public class Address {
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Enumerated(EnumType.STRING)
-    @Column(length = 20, nullable = false)
-    private AddressType type;
-
-    @NotBlank
-    @Size(max = 120)
-    private String street;
-
-    @Size(max = 20)
-    private String number;
-
-    @Size(max = 80)
-    private String complement;
-
-    @Size(max = 80)
-    private String district;
-
-    @Size(max = 80)
-    private String city;
-
-    @Size(max = 2)
-    private String state;
-
-    @Size(max = 80)
-    private String country;
-
-    @Size(max = 20)
-    private String zipCode;
-
-    @ManyToOne(fetch = FetchType.LAZY)
+    @JsonBackReference
+    @ManyToOne(optional = false, fetch = FetchType.LAZY)
     @JoinColumn(name = "researcher_id", nullable = false)
     private Researcher researcher;
 
-    public Address() {}
+    @Enumerated(EnumType.STRING)
+    @Column(name = "type", length = 20, nullable = false)
+    private AddressType type = AddressType.OUTRO;
 
-    public Address(Long id, AddressType type, String street, String number, String complement, String district, String city, String state, String country, String zipCode, Researcher researcher) {
-        this.id = id;
-        this.type = type;
-        this.street = street;
-        this.number = number;
-        this.complement = complement;
-        this.district = district;
-        this.city = city;
-        this.state = state;
-        this.country = country;
-        this.zipCode = zipCode;
-        this.researcher = researcher;
-    }
+    @Size(max = 120)
+    @Column(name = "street", length = 120)
+    private String street;
+
+    @Size(max = 20)
+    @Column(name = "number", length = 20)
+    private String number;
+
+    @Size(max = 80)
+    @Column(name = "complement", length = 80)
+    private String complement;
+
+    @Size(max = 80)
+    @Column(name = "district", length = 80)
+    private String district;
+
+    @Size(max = 80)
+    @Column(name = "city", length = 80)
+    private String city;
+
+    @Size(max = 2)
+    @Column(name = "state", length = 2)
+    private String state;
+
+    @Size(max = 60)
+    @Column(name = "country", length = 60)
+    private String country;
+
+    @Size(max = 9)
+    @Column(name = "zip_code", length = 9)
+    private String zipCode;
 
     public Long getId() { return id; }
-    public void setId(Long id) { this.id = id; }
+    public Researcher getResearcher() { return researcher; }
+    public void setResearcher(Researcher researcher) { this.researcher = researcher; }
     public AddressType getType() { return type; }
     public void setType(AddressType type) { this.type = type; }
     public String getStreet() { return street; }
@@ -80,6 +74,4 @@ public class Address {
     public void setCountry(String country) { this.country = country; }
     public String getZipCode() { return zipCode; }
     public void setZipCode(String zipCode) { this.zipCode = zipCode; }
-    public Researcher getResearcher() { return researcher; }
-    public void setResearcher(Researcher researcher) { this.researcher = researcher; }
 }

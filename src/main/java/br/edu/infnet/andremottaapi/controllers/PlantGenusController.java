@@ -1,7 +1,12 @@
 package br.edu.infnet.andremottaapi.controllers;
 
+import br.edu.infnet.andremottaapi.controllers.dto.PlantGenusRequestDTO;
+import br.edu.infnet.andremottaapi.controllers.dto.PlantGenusResponseDTO;
+import br.edu.infnet.andremottaapi.controllers.mappers.PlantGenusMapper;
+import br.edu.infnet.andremottaapi.domain.PlantFamily;
 import br.edu.infnet.andremottaapi.domain.PlantGenus;
-import br.edu.infnet.andremottaapi.domain.service.PlantGeneraService;
+import br.edu.infnet.andremottaapi.domain.service.PlantGenusService;
+import br.edu.infnet.andremottaapi.repository.PlantFamilyRepository;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -12,39 +17,57 @@ import java.net.URI;
 import java.util.List;
 
 @RestController
-@RequestMapping(value = "/api/plants-genera", produces = "application/json")
+@RequestMapping(value = "/api/plants-genus", produces = "application/json")
 public class PlantGenusController {
 
-    private final PlantGeneraService service;
+    private final PlantGenusService service;
+    private final PlantFamilyRepository familyRepository;
+    private final PlantGenusMapper mapper;
 
-    public PlantGenusController(PlantGeneraService service) {
+    public PlantGenusController(PlantGenusService service,
+                                PlantFamilyRepository familyRepository,
+                                PlantGenusMapper mapper) {
         this.service = service;
+        this.familyRepository = familyRepository;
+        this.mapper = mapper;
     }
 
     @GetMapping
     public List<PlantGenus> findAll() {
+        // manter como entidade para listagem simples; se quiser, pode trocar para List<PlantGenusResponseDTO>
         return service.findAll();
     }
 
     @GetMapping("/{id}")
-    public PlantGenus findById(@PathVariable Long id) {
+    public PlantGenusResponseDTO findById(@PathVariable Long id) {
         PlantGenus found = service.findById(id);
         if (found == null) throw new ResponseStatusException(HttpStatus.NOT_FOUND);
-        return found;
+        return mapper.toResponse(found);
     }
 
     @PostMapping(consumes = "application/json")
-    public ResponseEntity<PlantGenus> create(@Valid @RequestBody PlantGenus body) {
-        PlantGenus created = service.create(body);
-        return ResponseEntity.created(URI.create("/api/plants-genera/" + created.getId())).body(created);
+    public ResponseEntity<PlantGenusResponseDTO> create(@Valid @RequestBody PlantGenusRequestDTO body) {
+        PlantFamily family = familyRepository.findById(body.getFamilyId())
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.BAD_REQUEST, "Família não encontrada: id=" + body.getFamilyId()));
+
+        PlantGenus entity = mapper.toEntity(body, family);
+        PlantGenus created = service.create(entity);
+
+        PlantGenusResponseDTO resp = mapper.toResponse(created);
+        return ResponseEntity.created(URI.create("/api/plants-genus/" + created.getId())).body(resp);
     }
 
     @PutMapping("/{id}")
-    public PlantGenus update(@PathVariable Long id, @Valid @RequestBody PlantGenus body) {
+    public PlantGenusResponseDTO update(@PathVariable Long id, @Valid @RequestBody PlantGenusRequestDTO body) {
         PlantGenus exists = service.findById(id);
         if (exists == null) throw new ResponseStatusException(HttpStatus.NOT_FOUND);
-        body.setId(id);
-        return service.update(body);
+
+        PlantFamily family = familyRepository.findById(body.getFamilyId())
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.BAD_REQUEST, "Família não encontrada: id=" + body.getFamilyId()));
+
+        mapper.merge(exists, body, family);
+        PlantGenus saved = service.update(exists);
+        return mapper.toResponse(saved);
     }
 
     @DeleteMapping("/{id}")

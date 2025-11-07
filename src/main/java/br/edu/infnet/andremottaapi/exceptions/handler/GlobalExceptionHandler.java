@@ -1,6 +1,5 @@
 package br.edu.infnet.andremottaapi.exceptions.handler;
 
-import br.edu.infnet.andremottaapi.domain.PlantSpecie;
 import br.edu.infnet.andremottaapi.exceptions.PlantSpecieException.PlantSpecieException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -14,7 +13,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 @ControllerAdvice
-public class GlobalexceptoinHandler {
+public class GlobalExceptionHandler {
 
     @ExceptionHandler(MethodArgumentNotValidException.class)
     public ResponseEntity<Map<String, String>> handleMethodArgumentNotValidException(MethodArgumentNotValidException ex) {
@@ -39,4 +38,6 @@ public class GlobalexceptoinHandler {
 
         return new ResponseEntity<Map<String, String>>(map, HttpStatus.BAD_REQUEST);
     }
+
+
 }

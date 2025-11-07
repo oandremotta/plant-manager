@@ -9,11 +9,11 @@ import java.util.List;
 import java.util.Optional;
 
 @Service
-public class PlantGeneraService implements CrudService<PlantGenus, Long> {
+public class PlantGenusService implements CrudService<PlantGenus, Long> {
 
     private final PlantGenusRepository repository;
 
-    public PlantGeneraService(PlantGenusRepository repository) {
+    public PlantGenusService(PlantGenusRepository repository) {
         this.repository = repository;
     }
 
